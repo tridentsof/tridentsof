@@ -6,7 +6,7 @@
 <!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://github.com/tridentsof">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Engineering+Lead+%2F+Senior+Engineer+(6%2B+Years);Real-Time+Event-Driven+%E2%80%A2+Cloud-Native+%E2%80%A2+AI-Native;.NET+%2F+.NET+Aspire+%E2%80%A2+Microsoft+Azure+%E2%80%A2+Kubernetes;AWS-to-Azure+Migration+%E2%80%A2+IaC+Modules+%E2%80%A2+Disaster+Recovery" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Engineering+Lead+%2F+Senior+Engineer+(5%2B+Years);Insurance+Lead+Ingestion+%E2%80%A2+Partner+Platform+%E2%80%A2+Rule+Engine;.NET+10+%2F+ASP.NET+Core+%E2%80%A2+Microsoft+Azure+%E2%80%A2+Kubernetes;AWS-to-Azure+Migration+%E2%80%A2+IaC+Modules+%E2%80%A2+Disaster+Recovery" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,12 +28,12 @@
 
 ### 👨‍💻 About Me
 
-**Engineering Lead / Senior Engineer** with **6+ years** of experience building distributed systems across **Insurance**, **Marketing**, and **Mortgage**.
+**Engineering Lead / Senior Engineer** with **5+ years** of experience building distributed systems, focused on **Insurance** lead ingestion and partner platforms alongside **Marketing** and **Mortgage**.
 
-* 🤝 **Leadership & Client Collaboration:** I lead engineering teams to solve tough technical blockers, run production support and root-cause fixes, and manage direct communication with **US and UK stakeholders** on scope, trade-offs, and delivery.
+* 🤝 **Leadership & Client Collaboration:** I lead engineering teams to solve tough technical blockers, run production support and root-cause fixes, and manage direct communication with **clients** on scope, trade-offs, and delivery.
 * 🔄 **End-to-End SDLC Ownership:** From planning, grooming, and architecture design to automated testing (unit, integration, E2E), CI/CD standardization, and production reliability.
-* 🏗️ **Architecture & Cloud:** Real-time event-driven, cloud-native, and AI-native systems using **DDD** and fault-tolerant pipelines built for strict compliance, data integrity, and traffic spikes.
-* 🤖 **Agentic AI:** Embedding autonomous workflows, semantic retrieval, and AI-assisted engineering across delivery and business operations.
+* 🏗️ **Architecture & Cloud:** Real-time event-driven and cloud-native systems using **DDD** and fault-tolerant pipelines built for strict compliance, data integrity, and traffic spikes.
+* 🤖 **Agentic AI:** Embedding autonomous workflows and AI-assisted engineering across delivery and business operations.
 * 🎯 **Focus:** `.NET best practices` • `CI/CD standardization` • `Azure best practices` • `Engineering leadership`
 
 ---
@@ -42,9 +42,9 @@
 
 | Period | Role | Domain & Scope | Key Engineering Focus |
 | :--- | :--- | :--- | :--- |
-| **May 2025 – Present** | **Engineering Lead / Senior Engineer** | Enterprise Insurance & Real-Time Marketing *(US/UK Client)* | Event-driven ingestion, fast deduplication/suppression, server-side Meta/Google CAPI, `.NET / .NET Aspire`, Azure, Kubernetes, Agentic AI, production support, US/UK stakeholder alignment |
-| **Apr 2024 – Apr 2025** | **DevOps & Cloud Infrastructure Engineer** | Digital Mortgage Platform *(International Client)* | **AWS-to-Azure cloud migration**, Azure infrastructure design & management, reusable **IaC modules** (Bicep/Terraform), CI/CD standardization, **Disaster Recovery (DR)** & High Availability |
-| **Apr 2023 – May 2025** | **Middle Software Developer** | Digital Mortgage Closing & Legal Trust *(International Client)* | Legal-grade **e-Signature**, Remote Online Notarization (**RON**), immutable **Audit Trail**, eKYC gateways, high-value transaction integrity |
+| **May 2025 – Present** | **Engineering Lead / Senior Engineer** | Insurance Lead Ingestion, Partner Platform & Marketing *(Enterprise Client)* | **Insurance lead ingestion platform** interacting with external lead platforms, configurable **rejection rule engine**, **Partner management platform**, server-side Meta/Google CAPI, `.NET 10`, Azure, Kubernetes, Agentic AI, production support, client alignment |
+| **Apr 2024 – Apr 2025** | **DevOps & Cloud Infrastructure Engineer** | Digital Mortgage Platform *(International Client)* | **AWS-to-Azure cloud migration**, Azure infrastructure design & management, reusable **IaC modules** (Terraform), CI/CD standardization, **Disaster Recovery (DR)** & High Availability |
+| **Apr 2023 – May 2025** | **Middle Software Developer** | Digital Mortgage Closing & Legal Trust *(International Client)* | Legal-grade **e-Signature**, Remote Online Notarization (**RON**), immutable **Audit Trail** |
 
 ---
 
@@ -52,9 +52,8 @@
 
 <p>
   <strong>Backend &amp; .NET Ecosystem</strong><br />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 10" />
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/.NET_Aspire-68217A?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Aspire" />
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
@@ -65,7 +64,7 @@
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Terraform_%2F_Bicep_IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="IaC" />
+  <img src="https://img.shields.io/badge/Terraform_IaC-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform IaC" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
   <img src="https://img.shields.io/badge/AWS_(Migration)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
@@ -78,7 +77,6 @@
   <img src="https://img.shields.io/badge/Domain--Driven_Design-1E3A5F?style=for-the-badge" alt="DDD" />
   <img src="https://img.shields.io/badge/Disaster_Recovery_(DR)-0369A1?style=for-the-badge" alt="Disaster Recovery" />
   <img src="https://img.shields.io/badge/Agentic_AI-0284C7?style=for-the-badge" alt="Agentic AI" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
 </p>
 
 ---
