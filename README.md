@@ -1,12 +1,12 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=200&section=header&text=Trident%20-%20Dang%20Phuoc%20Tri&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Lead%20/%20Senior%20Engineer&descAlignY=62&descSize=16" alt="Trident Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=200&section=header&text=Trident%20-%20Dang%20Phuoc%20Tri&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Lead%20/%20Senior%20Fullstack%20Engineer&descAlignY=62&descSize=16" alt="Trident Header Banner" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://github.com/tridentsof">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Engineering+Lead+%2F+Senior+Engineer+(5%2B+Years);Insurance+Lead+Ingestion+%E2%80%A2+Partner+Platform+%E2%80%A2+Rule+Engine;.NET+10+%2F+ASP.NET+Core+%E2%80%A2+Microsoft+Azure+%E2%80%A2+Kubernetes;AWS-to-Azure+Migration+%E2%80%A2+IaC+Modules+%E2%80%A2+Disaster+Recovery" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Engineering+Lead+%2F+Senior+Fullstack+Engineer+(5%2B+Years);Insurance+Lead+Ingestion+%E2%80%A2+Partner+Platform+%E2%80%A2+Rule+Engine;.NET+10+%2F+ASP.NET+Core+%E2%80%A2+Microsoft+Azure+%E2%80%A2+Kubernetes;AWS-to-Azure+Migration+%E2%80%A2+IaC+Modules+%E2%80%A2+Disaster+Recovery" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 
 ### 👨‍💻 About Me
 
-**Engineering Lead / Senior Engineer** with **5+ years** of experience building distributed systems, focused on **Insurance** lead ingestion and partner platforms alongside **Marketing** and **Mortgage**.
+**Engineering Lead / Senior Fullstack Engineer** with **5+ years** of experience building distributed systems, focused on **Insurance** lead ingestion and partner platforms alongside **Marketing** and **Mortgage**.
 
 * 🤝 **Leadership & Client Collaboration:** I lead engineering teams to solve tough technical blockers, run production support and root-cause fixes, and manage direct communication with **clients** on scope, trade-offs, and delivery.
 * 🔄 **End-to-End SDLC Ownership:** From planning, grooming, and architecture design to automated testing (unit, integration, E2E), CI/CD standardization, and production reliability.
@@ -42,7 +42,7 @@
 
 | Period | Role | Domain & Scope | Key Engineering Focus |
 | :--- | :--- | :--- | :--- |
-| **May 2025 – Present** | **Engineering Lead / Senior Engineer** | Insurance Lead Ingestion, Partner Platform & Marketing *(Enterprise Client)* | **Insurance lead ingestion platform** interacting with external lead platforms, configurable **rejection rule engine**, **Partner management platform**, server-side Meta/Google CAPI, `.NET 10`, Azure, Kubernetes, Agentic AI, production support, client alignment |
+| **May 2025 – Present** | **Engineering Lead / Senior Fullstack Engineer** | Insurance Lead Ingestion, Partner Platform & Marketing *(Enterprise Client)* | **Insurance lead ingestion platform** interacting with external lead platforms, configurable **rejection rule engine**, **Partner management platform**, server-side Meta/Google CAPI, `.NET 10`, Azure, Kubernetes, Agentic AI, production support, client alignment |
 | **Apr 2024 – Apr 2025** | **DevOps & Cloud Infrastructure Engineer** | Digital Mortgage Platform *(International Client)* | **AWS-to-Azure cloud migration**, Azure infrastructure design & management, reusable **IaC modules** (Terraform), CI/CD standardization, **Disaster Recovery (DR)** & High Availability |
 | **Apr 2023 – May 2025** | **Middle Software Developer** | Digital Mortgage Closing & Legal Trust *(International Client)* | Legal-grade **e-Signature**, Remote Online Notarization (**RON**), immutable **Audit Trail** |
 
