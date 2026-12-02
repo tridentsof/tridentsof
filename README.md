@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=210&section=header&text=Trident%20(%C4%90%E1%BA%B7ng%20Ph%C6%B0%E1%BB%9Bc%20Tr%C3%AD)&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Lead%20%2F%20Senior%20Engineer%20%E2%80%A2%20Distributed%20Systems%20%26%20Azure&descAlignY=62&descSize=16" alt="Trident Header Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0284c7&height=200&section=header&text=Trident%20-%20Dang%20Phuoc%20Tri&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Lead%20/%20Senior%20Engineer&descAlignY=62&descSize=16" alt="Trident Header Banner" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
@@ -95,16 +95,17 @@
 ### 📊 GitHub Analytics & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tridentsof&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=tridentsof&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="GitHub Stats" height="165" />
   <img src="https://streak-stats.demolab.com?user=tridentsof&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tridentsof&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=tridentsof&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tridentsof&theme=tokyonight" alt="GitHub Profile Summary & Activity" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tridentsof&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" width="95%" />
+  <img src="https://ghchart.rshah.org/38bdf8/tridentsof" alt="GitHub Contribution Chart" width="90%" />
 </p>
 
 ---
